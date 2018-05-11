@@ -5,7 +5,7 @@
 
 That little process, that step by step approach, that _algorithm_ worked pretty well for life on earth.  
 
-Now what if we want to:  
+Now what about stuff like:  
 . Get the thread of execution  
 . Byte some bits
 . Pop the stack  
