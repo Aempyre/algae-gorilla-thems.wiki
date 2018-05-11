@@ -1,7 +1,7 @@
-10  Eat OR photo-synthesize
-20  Survive
-30  Reproduce
-33  Goto 10
+10  Eat OR photo-synthesize  
+20  Survive  
+30  Reproduce  
+33  Goto 10  
 
 That little process, that step by step approach, that _algorithm_ worked pretty well for life on earth.  
 
