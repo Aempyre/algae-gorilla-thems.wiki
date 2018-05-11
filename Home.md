@@ -7,7 +7,7 @@ That little process, that step by step approach, that _algorithm_ worked pretty 
 
 Now what about stuff like:  
 . Get the thread of execution  
-. Byte some bits
+. Byte some bits  
 . Pop the stack  
 . and RETURN
 
