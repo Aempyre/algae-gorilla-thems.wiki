@@ -11,4 +11,4 @@ Now what if we want to:
 . Pop the stack  
 . and RETURN
 
-Yes, there are steps that work pretty well for life on planet software too.
+Yes, there are step-by-steps that work pretty well for life on planet software too.
